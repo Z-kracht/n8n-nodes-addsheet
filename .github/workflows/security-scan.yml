@@ -20,4 +20,4 @@ jobs:
     # Bij schedule ontbreekt github.event.repository (geen webhook-payload); schedule draait
     # altijd op de default branch. Bij workflow_dispatch wél controleren op de branch.
     if: github.event_name == 'schedule' || (github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch)
-    uses: Z-kracht/zkracht-security/.github/workflows/repo-scan.yml@28bf062bbfb5e15514dc0dd15cb1564a9a882ce1 # zkracht-security main, 11 nov 2026 (job.workflow_sha) — bewust bijwerkennov 2026 (pin-fix) — bewust bijwerken
+    uses: Z-kracht/zkracht-security/.github/workflows/repo-scan.yml@625bb5cf06d0b8fa6968d1c534cbdf92f7305206  # zkracht-security main, 1 dec 2026 (vals-alarmfix, zkracht-security#9) — bewust bijwerken
